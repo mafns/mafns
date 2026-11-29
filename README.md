@@ -4,13 +4,11 @@
 
 ---
 
-### 👋 About me
+### 👋 Hey , I'm Affaan
 
-I've always been the person who asks "but why does it do that?" one time too many. For a long time that curiosity didn't really have anywhere to go.
+I work with data and machine learning to find patterns and turn them into better decisions.
 
-Data gave it somewhere. Behind almost every question I care about there's a dataset that already knows part of the answer. The fun is in getting it to talk: cleaning it, poking at it, and modelling it until the pattern finally shows up.
-
-I'm not tied to one tool or one corner of the field. I go wherever the question takes me, whether that's a quick chart, a model, or rebuilding the pipeline the data came from.
+To every outlier in my dataset: *"I don't know who you are. But I will find you."*
 
 ---
 
