@@ -23,11 +23,11 @@ To every outlier in my dataset: *"I don't know who you are. But I will find you.
 ### 📊 GitHub activity
 
 <p align="center">
-  <img src="assets/activity.svg?v=1798646622" alt="GitHub activity" width="100%"/>
+  <img src="assets/activity.svg?v=1798668000" alt="GitHub activity" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="games/pacman-contribution-graph-dark.svg?v=1798646622" alt="Pac-Man contribution graph" width="100%"/>
+  <img src="games/pacman-contribution-graph-dark.svg?v=1798668000" alt="Pac-Man contribution graph" width="100%"/>
 </p>
 
 ---
